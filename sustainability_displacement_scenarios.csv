@@ -1,0 +1,5 @@
+price_scenario,dispatch,solar_mwp,hydrogen_tonnes_per_year,hydrogen_electricity_mwh_per_year,curtailed_renewables_mwh_per_year,gross_fossil_h2_reference_low_tco2e_per_year,gross_fossil_h2_reference_high_tco2e_per_year,condition
+lecturer_original,demand_first,0.0,3463.489287,193609.051128,954205.705815,34634.893,41561.871,Only if this hydrogen fully replaces unabated natural-gas hydrogen; excludes electrolysis lifecycle emissions and other differences
+lecturer_original,demand_first,98.0,3489.041663,195037.428976,979281.679225,34890.417,41868.500,Only if this hydrogen fully replaces unabated natural-gas hydrogen; excludes electrolysis lifecycle emissions and other differences
+ofgem_monthly_scaled,demand_first,0.0,3463.489287,193609.051128,954205.705815,34634.893,41561.871,Only if this hydrogen fully replaces unabated natural-gas hydrogen; excludes electrolysis lifecycle emissions and other differences
+ofgem_monthly_scaled,demand_first,98.0,3489.041663,195037.428976,979281.679225,34890.417,41868.500,Only if this hydrogen fully replaces unabated natural-gas hydrogen; excludes electrolysis lifecycle emissions and other differences

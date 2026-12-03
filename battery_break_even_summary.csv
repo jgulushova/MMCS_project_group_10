@@ -1,0 +1,4 @@
+scenario,reference_battery_mw,reference_annual_net_gbp,break_even_found,tested_floor_eur_per_mwh,threshold_lower_eur_per_mwh,threshold_upper_eur_per_mwh,illustrative_threshold_midpoint_eur_per_mwh,battery_mw_below_threshold
+demand_first_lecturer,0.0,15104796.672290206,True,,21968.613370721352,22207.83588587435,22087.900768909767,32.7125488802263
+demand_first_ofgem,0.0,15104796.672290437,True,,50336.98282008768,51062.84324036936,50698.61401394818,30.469661594479206
+market_ofgem_grid1125,0.0,15393971.41993612,True,,26125.231327205744,26409.716444294532,26267.08874986157,50.673579433326005

@@ -1,0 +1,5 @@
+test,H_MW,B_MW,annual_net_GBP,result
+priority_no_surplus,0.0,0.0,0.0,PASS
+constant_surplus_hydrogen,5.0,0.0,6358055.092880533,PASS
+solar_direct_to_demand,0.0,0.0,-602366.1273690261,PASS
+battery_extreme_spread,0.0,111.11111111111113,17474803.256826393,PASS

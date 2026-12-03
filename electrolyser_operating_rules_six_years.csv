@@ -1,0 +1,4 @@
+rule,year_sample,electrolyser_mw,hydrogen_tonnes_per_year,annual_grid_purchase_mwh,annual_grid_purchase_cost_gbp,annual_renewable_h2_mwh,days_on,annual_incremental_gbp,solution_status,electricity_price_scenario,grid_purchases_allowed,grid_share_of_h2_electricity_percent,change_vs_flexible_gbp_per_year
+flexible_renewable,2020_2025,87.79322867809323,3463.4892867184044,0.0,0.0,193609.0511275588,,15104796.672290202,OPTIMAL,lecturer_original,False,0.0,0.0
+min20_when_on_renewable,2020_2025,88.01997445932588,3461.855775824932,0.0,0.0,193517.7378686137,592.0,15044608.168609586,OPTIMAL,lecturer_original,False,0.0,-60188.50368061662
+always_on20_with_grid,2020_2025,38.79358205640684,5000.000000000008,187280.33097910436,7480473.984574421,92219.66902089612,2192.0,31729144.487831898,OPTIMAL,lecturer_original,True,67.00548514458104,16624347.815541696
